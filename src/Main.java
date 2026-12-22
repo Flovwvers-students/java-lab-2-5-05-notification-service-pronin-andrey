@@ -34,10 +34,11 @@ public final class Main {
 
         int borisId = 2;
         String borisName = "Борис";
+        String borisEmail = "boris@example.com";
         String borisPhone = "+79990000002";
         String borisToken = "user-2";
         Set<String> borisChannels = Set.of(SmsChannel.TYPE, PushChannel.TYPE);
-        User boris = new Subscriber(borisId, borisName, null, borisPhone, borisToken, borisChannels);
+        User boris = new Subscriber(borisId, borisName, borisEmail, borisPhone, borisToken, borisChannels);
 
         return List.of(anna, boris);
     }

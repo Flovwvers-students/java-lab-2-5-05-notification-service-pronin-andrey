@@ -9,6 +9,6 @@ public abstract class ConsoleChannel implements NotificationChannel {
             throw new NotificationDeliveryException("не указан адрес доставки");
         }
 
-        System.out.printf("%s | %s | %s | %s%n", user.getName(), getType(), contact, message);
+        System.out.printf("%s | %s | %s | %s%n", user.getName(), id(), contact, message);
     }
 }

@@ -8,7 +8,7 @@ public final class NotificationService {
     public void broadcast(List<User> users, String message, List<NotificationChannel> channels) {
         for (User user : users) {
             for (NotificationChannel channel : channels) {
-                String type = channel.getType();
+                String type = channel.id();
 
                 if (!user.isNotificationEnabled(type)) {
                     System.out.printf("%s | %s | пропущено%n", user.getName(), type);

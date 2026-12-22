@@ -2,7 +2,7 @@ public final class PushChannel extends ConsoleChannel {
     public static final String TYPE = "push";
 
     @Override
-    public String getType() {
+    public String id() {
         return TYPE;
     }
 

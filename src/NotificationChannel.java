@@ -1,5 +1,5 @@
 public interface NotificationChannel {
-    String getType();
+    String id();
 
     void send(User user, String message) throws NotificationDeliveryException;
 }

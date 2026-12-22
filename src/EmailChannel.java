@@ -2,7 +2,7 @@ public final class EmailChannel extends ConsoleChannel {
     public static final String TYPE = "email";
 
     @Override
-    public String getType() {
+    public String id() {
         return TYPE;
     }
 

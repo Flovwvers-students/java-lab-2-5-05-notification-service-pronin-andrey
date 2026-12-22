@@ -2,7 +2,7 @@ public final class SmsChannel extends ConsoleChannel {
     public static final String TYPE = "sms";
 
     @Override
-    public String getType() {
+    public String id() {
         return TYPE;
     }
 

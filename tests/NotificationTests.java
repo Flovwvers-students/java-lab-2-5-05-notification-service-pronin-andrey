@@ -40,7 +40,7 @@ public final class NotificationTests {
     private static void expectDeliveryError(NotificationChannel channel, User user) {
         try {
             channel.send(user, MESSAGE);
-            throw new AssertionError("Принят пустой контакт для " + channel.getType());
+            throw new AssertionError("Принят пустой контакт для " + channel.id());
         } catch (NotificationDeliveryException exception) {
             if (exception.getMessage().isBlank()) {
                 throw new AssertionError("Нет описания ошибки", exception);
