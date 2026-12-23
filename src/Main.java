@@ -15,7 +15,7 @@ public final class Main {
         List<NotificationChannel> reminderChannels = List.of(email, sms, push);
 
         int classroom = 304;
-        String assignment = "лабораторную № 5";
+        String assignment = "Лабораторная № 5";
         String deadline = "13 ноября";
         Notification change = new ClassroomChangeNotification(classroom);
         Notification reminder = new DeadlineReminderNotification(assignment, deadline);

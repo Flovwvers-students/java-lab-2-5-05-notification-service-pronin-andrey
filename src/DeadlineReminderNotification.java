@@ -12,6 +12,6 @@ public final class DeadlineReminderNotification extends Notification {
 
     @Override
     protected String formatBody() {
-        return "Сдать " + assignment + " до " + deadline;
+        return "Срок сдачи работы „" + assignment + "“ — " + deadline;
     }
 }
